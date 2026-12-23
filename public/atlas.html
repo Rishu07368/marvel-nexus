@@ -1,0 +1,201 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Marvel Nexus</title>
+<meta name="claude:search" content="An unofficial fan atlas of the Marvel fictional universe. Explore a cosmology map, character profiles, side-by-side comparison, realities, events and reading paths. Dark observatory style.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;--bg:#03040b;--panel:rgba(14,19,42,.72);--ink:#eef2ff;--mute:#8f9ac2;--line:rgba(130,160,255,.18);--blue:#4fd1ff;--violet:#9d7bff;--red:#ff3d6e;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}body{margin:0;background:radial-gradient(ellipse at 30% 20%,#11163a,var(--bg) 65%) fixed var(--bg);color:var(--ink);font:14px/1.65 Inter,system-ui,sans-serif;min-height:100vh}
+#gx{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;display:none}.home #gx{display:block}
+header{position:relative;z-index:3;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:14px 18px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.025em;line-height:1.1}
+h1{margin:0;font-size:20px;background:linear-gradient(90deg,#fff,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(34px,7vw,64px);margin:6px 0 18px}h3{font-size:26px;margin:0 0 6px}
+input,select,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+#q{flex:1;min-width:180px;max-width:440px}button{cursor:pointer;transition:.2s}button:hover,input:focus{border-color:var(--blue);box-shadow:0 0 18px rgba(79,209,255,.3)}
+button[aria-pressed=true]{background:linear-gradient(100deg,#2b2175,#123c63);border-color:var(--blue)}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}a{color:var(--blue)}
+#nav{position:fixed;z-index:4;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;overflow-x:auto;padding:6px;background:rgba(8,11,28,.92);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 50px #000}
+#nav a{padding:8px 14px;border-radius:12px;color:var(--mute);text-decoration:none;white-space:nowrap}#nav a.on{color:#fff;background:linear-gradient(120deg,rgba(157,123,255,.45),rgba(79,209,255,.22));box-shadow:inset 0 0 0 1px var(--line)}
+main{position:relative;z-index:2;max-width:920px;margin:auto;padding:10px 16px}footer{max-width:920px;margin:auto;padding:16px 18px 110px;position:relative;z-index:2}
+.home main{margin-top:48vh;pointer-events:none}.home main>*{pointer-events:auto}
+.item,table,.dos{background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(16px);clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+.item,.dos{padding:22px;margin:12px 0;animation:up .35s ease both}.item .item{background:none;border:0;padding:0;margin:0;backdrop-filter:none;clip-path:none}@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.dos{border-top:2px solid var(--blue)}.tier{font:700 24px/1.2 'Space Grotesk';color:var(--blue);margin:14px 0}
+.tags span{display:inline-block;margin:0 6px 6px 0;padding:4px 12px;border:1px solid var(--violet);border-radius:999px;background:rgba(157,123,255,.12)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0}.chips button{white-space:nowrap}
+.tl{border-left:2px solid var(--violet);padding-left:22px}.tl .item{overflow:visible}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.mute{color:var(--mute);font-size:12.5px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:14px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+svg{width:100%;max-width:640px;display:block;margin:auto}svg g{cursor:pointer}svg g circle{filter:drop-shadow(0 0 8px var(--blue))}svg text{fill:var(--ink);font-size:11px}
+@media(min-width:900px){#nav{right:auto;top:84px;bottom:auto;left:16px;flex-direction:column;width:150px}main,footer{margin-left:max(190px,calc(50% - 460px))}footer{padding-bottom:20px}
+.home main{margin:0 16px 0 auto;width:400px;height:calc(100vh - 90px);overflow-y:auto}.home footer{width:45%;margin-left:190px;position:fixed;bottom:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.dim #gx{display:block;opacity:.35}.no3d #gx{display:none}.no3d.home main{margin-top:0}
+.home footer{font-size:10.5px}
+
+:root{--panel:linear-gradient(160deg,rgba(24,30,58,.78),rgba(8,10,24,.82));--line:rgba(180,195,255,.11);--mute:#8b93b3}
+body{-webkit-font-smoothing:antialiased}h1{font-size:15px;font-weight:500;letter-spacing:.34em;text-transform:uppercase}
+h2{font-weight:500}h3{font-size:28px;font-weight:500}
+.item,.dos,table{clip-path:none;border-radius:16px;border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 24px 60px rgba(0,0,0,.45)}
+.dos{border-top:1px solid rgba(120,200,255,.45);padding:26px}
+.tier{font:300 27px/1.25 'Space Grotesk',sans-serif;color:var(--ink);padding:16px 0;border-block:1px solid var(--line);margin:18px 0}
+.tags span{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:6px;font-size:12.5px}
+.chips{scrollbar-width:none;mask-image:linear-gradient(90deg,#000 85%,transparent)}
+input,select,button{background:rgba(14,18,38,.7);border-color:var(--line);border-radius:10px;font-size:13px}
+button:hover,input:focus{border-color:rgba(140,190,255,.5);box-shadow:none}
+button[aria-pressed=true]{background:#e9edff;color:#070918;border-color:#e9edff}
+#sp{appearance:none;width:30px!important;height:17px;padding:0;margin-right:6px;vertical-align:-4px;border-radius:9px;background:radial-gradient(circle at 8px 50%,#fff 5px,transparent 6px) #2a3154}
+#sp:checked{background:radial-gradient(circle at 21px 50%,#fff 5px,transparent 6px) #5b6cff}
+#nav{background:rgba(10,13,30,.8);backdrop-filter:blur(20px);scrollbar-width:none}
+#nav a{font-size:13px;transition:.2s}#nav a:hover{color:#fff}#nav a.on{background:rgba(255,255,255,.08);box-shadow:inset 2px 0 #7ea2ff}
+body.home::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 45% 45%,transparent 50%,rgba(1,2,8,.75))}
+</style></head><body>
+<canvas id="gx" aria-label="Rotatable 3D map of cosmic entities"></canvas><header><h1>Marvel Nexus</h1><input id="q" type="search" placeholder="Search characters, realities, events" aria-label="Search"><nav id="nav"></nav>
+<label class="mute"><input type="checkbox" id="sp" style="width:auto"> Show spoilers</label> <span class="mute" id="prog"></span></header>
+<main id="m"></main>
+<footer class="mute">Unofficial fan project, not affiliated with Marvel. Power tiers are editorial judgements, not Marvel measurements. “Unsourced” entries come from general knowledge and have not been checked against a source. Sourced entries were checked against search excerpts only.</footer>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script><script>
+const S={tri:['Marvel.com: Living Tribunal','https://marvel.com/characters/living-tribunal'],triw:['Wikipedia: Living Tribunal','https://en.wikipedia.org/wiki/Living_Tribunal'],et:['Marvel.com: Eternity history','https://www.marvel.com/articles/comics/eternity-character-history-in-the-comics'],toaa:['SlashFilm: One Above All','https://www.slashfilm.com/2149192/one-above-all-marvel-most-powerful-being-explained/'],av:['Marvel.com: Start here, Avengers','https://marvel.com/comics/guides/1163/start-here-avengers'],sw:['Marvel.com: Secret Wars guide','https://www.marvel.com/articles/comics/secret-wars-official-marvel-guide'],hick:['Marvel.com: Hickman reading guide','https://www.marvel.com/comics/guides/1248/reading-guide-jonathan-hickman']};
+// name, group, first appearance, creators, description, spoiler, tier, abilities, limits, sources
+const C=[
+['The One Above All','Supreme','Concept used in several comics','Various','The creator figure above the Marvel multiverse.','','Incomparable','Creation','No defined limits; portrayals vary',['toaa']],
+['Living Tribunal','Abstract','Strange Tales #157 (1967)','Stan Lee, Marie Severin','Multiversal judge who answers to the One Above All.','It dies opposing the Beyonders; Adam Warlock later takes the vacant post.','Cosmological','Judgement, reality control','Bound to its office',['tri','triw']],
+['Eternity','Abstract','Strange Tales #138 (1965)','Stan Lee, Steve Ditko','The embodiment of a universe’s totality and of time.','Thanos, using the Heart of the Universe, overcomes it.','Universal or higher (varies by incarnation)','Cosmic awareness, reality control','Has been overcome or imprisoned',['et']],
+['Galactus','Cosmic','Fantastic Four #48 (1966)','Stan Lee, Jack Kirby','World-consuming being with a role in cosmic balance.','','Universal (varies with hunger)','Power Cosmic, energy projection','Weakened by hunger; Ultimate Nullifier threat',[]],
+['Thanos','Villain','Iron Man #55 (1973)','Jim Starlin','Titan of Eternals lineage, devoted to Death.','In The Infinity Gauntlet (1991) he erases half of all life.','Planetary+ base; far higher with the Gauntlet','Strength, durability, genius, energy','Base form can be beaten; his own flaws undo victories',['av']],
+['Thor','Hero','Journey into Mystery #83 (1962)','Stan Lee, Larry Lieber, Jack Kirby','Asgardian god of thunder.','','Planetary and above','Strength, storms, Mjolnir, flight','Magic, peers of godly power',[]],
+['Hulk','Hero','Incredible Hulk #1 (1962)','Stan Lee, Jack Kirby','Bruce Banner’s gamma-born other self.','Immortal Hulk ties gamma to the One Below All.','Planetary (rises with rage)','Strength, regeneration','Banner; mental manipulation',[]],
+['Doctor Doom','Villain','Fantastic Four #5 (1962)','Stan Lee, Jack Kirby','Ruler of Latveria who combines science and sorcery.','In Secret Wars (2015) he rules Battleworld as God Emperor.','Street to planetary; multiversal as God Emperor','Intellect, magic, armour','Pride; rivalry with Reed Richards',[]],
+['Scarlet Witch','Hero','X-Men #4 (1964)','Stan Lee, Jack Kirby','Wanda Maximoff, wielder of chaos magic.','At the end of House of M she removes most mutants’ powers.','Varies widely; reality-altering at peak','Chaos magic, probability','Instability; control varies',[]],
+['Jean Grey','Hero','X-Men #1 (1963)','Stan Lee, Jack Kirby','Omega-level telepath and telekinetic linked to the Phoenix Force.','','Planetary; cosmic with the Phoenix','Telepathy, telekinesis','Phoenix corruption',[]],
+['Spider-Man','Hero','Amazing Fantasy #15 (1962)','Stan Lee, Steve Ditko','Peter Parker, a spider-powered New York hero.','','Street level','Agility, strength, spider-sense','Human durability limits',[]],
+['Molecule Man','Cosmic','Fantastic Four #20 (1963)','Stan Lee, Jack Kirby','Owen Reece, manipulator of matter and energy.','He is central to the 2015 Secret Wars resolution.','Multiversal in Secret Wars','Molecular control','Psychological blocks',[]]];
+const R=[['Earth-616','Primary Marvel Comics continuity.'],['Earth-1610','The original Ultimate line, begun in 2000. Separate from 616.'],['Earth-6160','The newer Ultimate Universe. Do not confuse with 1610.'],['Earth-199999','Handbook designation for the MCU. The MCU itself also calls its main world 616, a different continuity.'],['Earth-838','MCU reality seen in Doctor Strange in the Multiverse of Madness.'],['Earth-2149','Marvel Zombies.'],['Earth-90214','Marvel Noir.']];
+// year, title, why, spoiler, sources, path, essential
+const E=[[1984,'Secret Wars','Heroes and villains are taken to Battleworld by the Beyonder.','Spider-Man returns with the black symbiote costume.',['sw'],'Events',1],[1991,'The Infinity Gauntlet','Thanos gathers the gems.','His snap removes half of all life.',['av'],'Cosmic',1],[2005,'House of M','A reshaped reality with mutants ascendant.','“No more mutants” follows.',['av'],'Avengers',1],[2006,'Annihilation','A cosmic war launched from the Negative Zone.','It rebuilds Nova and the cosmic line.',[],'Cosmic',0],[2006,'Civil War','Heroes split over registration.','It ends with Captain America surrendering.',['av'],'Avengers',1],[2012,'Avengers vs. X-Men','The Phoenix Force returns and the teams clash.','Cyclops kills Professor X.',[],'X-Men',0],[2013,'Hickman Avengers and New Avengers','Incursions build toward the end of the multiverse.','',['hick'],'Cosmic',1],[2015,'Secret Wars','The finale of the incursion story, set on Battleworld.','Doom rules as God Emperor until Reed Richards defeats him.',['sw','hick'],'Events',1]];
+let seen=[];try{seen=JSON.parse(localStorage.getItem('nx'))||[]}catch(e){}
+const $=id=>document.getElementById(id),spoil=t=>t?($('sp').checked?`<p>${t}</p>`:'<p class="mute">Spoiler hidden</p>'):'';
+const src=a=>a.length?'<p class="mute">Sources: '+a.map(k=>`<a href="${S[k][1]}" target="_blank" rel="noopener">${S[k][0]}</a>`).join(', ')+'</p>':'<p class="mute">Unsourced</p>';
+const card=c=>`<div class="item"><h3>${c[0]}</h3><p>${c[4]}</p>${spoil(c[5])}<p class="mute">${c[1]}. First appearance: ${c[2]}. Creators: ${c[3]}.</p><p><b>Tier:</b> ${c[6]}<br><b>Abilities:</b> ${c[7]}<br><b>Limits:</b> ${c[8]}</p>${src(c[9])}<button data-x="${c[0]}">${seen.includes(c[0])?'Explored ✓':'Mark explored'}</button></div>`;
+const ev=e=>`<div class="item"><h3>${e[0]}: ${e[1]}</h3><p>${e[2]}</p>${spoil(e[3])}${src(e[4])}</div>`;
+const rl=r=>`<div class="item"><h3>${r[0]}</h3><p>${r[1]}</p><p class="mute">Unsourced</p></div>`;
+let pick='Living Tribunal',a='Thor',b='Hulk',path='Cosmic';
+const V={
+cosmos(){const n=[['The One Above All',0,0],['Living Tribunal',80,-90],['Eternity',80,90],['Galactus',160,30],['Molecule Man',160,160],['Jean Grey',160,235]];
+return `<h2>Cosmology map</h2><p class="mute">Tap a node. Distance is layout only, not a strict ranking. Lines show documented links.</p><svg viewBox="-220 -200 440 400">${[80,160].map(r=>`<circle r="${r}" fill="none" stroke="var(--line)" stroke-dasharray="2 5"/>`).join('')}${n.map(([k,r,g],i)=>{const x=r*Math.cos(g*Math.PI/180),y=r*Math.sin(g*Math.PI/180);return `${i==1?`<line x2="${x}" y2="${y}" stroke="var(--violet)"/>`:''}<g tabindex="0" role="button" data-n="${k}"><circle cx="${x}" cy="${y}" r="${k==pick?13:8}" fill="var(--${['red','violet','blue','violet','blue','red'][i]})"/><text x="${x}" y="${y+27}" text-anchor="middle">${k}</text></g>`}).join('')}</svg>${card(C.find(c=>c[0]==pick))}<div class="item"><h3>Three words that get mixed up</h3><p><b>Universe:</b> one reality. <b>Timeline:</b> a branch of history, not automatically a new universe. <b>Multiverse:</b> the collection of universes. <b>Incursion:</b> two universes’ Earths colliding, threatening both.</p></div>`},
+characters:()=>'<h2>Characters</h2>'+C.map(card).join(''),
+compare(){const o=s=>C.map(c=>`<option ${c[0]==s?'selected':''}>${c[0]}</option>`).join(''),x=C.find(c=>c[0]==a),y=C.find(c=>c[0]==b);return `<h2>Power lab</h2><div class="row"><select id="a" aria-label="First">${o(a)}</select> vs <select id="b" aria-label="Second">${o(b)}</select></div><table><tr><th></th><th>${a}</th><th>${b}</th></tr>${[['Tier',6],['Abilities',7],['Limits',8],['Debut',2]].map(([l,i])=>`<tr><th>${l}</th><td>${x[i]}</td><td>${y[i]}</td></tr>`).join('')}</table><p><b>No winner declared.</b> The outcome depends on incarnation, writer and conditions. Issue-level feat evidence has not been collected yet, so confidence is low.</p>`},
+realities:()=>'<h2>Realities</h2>'+R.map(rl).join(''),
+timeline:()=>'<h2>Publication timeline</h2><p class="mute">Year publication began, not in-story date.</p>'+E.map(ev).join(''),
+reading(){const l=E.filter(e=>e[5]==path);return `<h2>Reading paths</h2><div class="row">${['Cosmic','Avengers','X-Men','Events'].map(p=>`<button data-p="${p}" aria-pressed="${p==path}">${p}${p==path?' ✓':''}</button>`).join('')}</div>`+l.map(e=>`<div class="item"><b>${e[6]?'Essential':'Optional'}</b>${ev(e)}</div>`).join('')}};
+const X=[
+['teams','Avengers','Debut 1963. Founders: Iron Man, Thor, Hulk, Ant-Man, Wasp.'],['teams','X-Men','Debut 1963. Professor X’s mutant team; first five: Cyclops, Marvel Girl, Beast, Angel, Iceman.'],['teams','Fantastic Four','Debut 1961. Reed Richards, Sue Storm, Johnny Storm, Ben Grimm.'],['teams','Guardians of the Galaxy','Original team 1969; the better-known modern line-up dates to 2008.'],['teams','Illuminati','Secret council including Iron Man, Reed Richards, Doctor Strange, Black Bolt, Namor and Professor X.'],['teams','S.H.I.E.L.D. and Hydra','Opposed espionage organisations, both debuting in 1965.'],['teams','Brotherhood of Mutants','Debut 1964. Founded under Magneto in opposition to the X-Men.'],
+['artefacts','Infinity Gems / Stones','Comics Gems and MCU Stones are separate continuities. In comics they are generally limited to their own universe.'],['artefacts','Mjolnir','Thor’s hammer, wielded only by those judged worthy.'],['artefacts','Stormbreaker','In comics, Beta Ray Bill’s hammer (1984). In the MCU, Thor’s axe.'],['artefacts','Ultimate Nullifier','Weapon able to threaten even Galactus; risky to its wielder.'],['artefacts','Cosmic Cube','Device that reshapes reality according to its user’s will.'],['artefacts','Darkhold','Book of dark magic tied to the elder god Chthon.'],
+['lore','Mystic arts','The Sorcerer Supreme defends Earth’s reality; the Vishanti (Agamotto, Oshtur, Hoggoth) are major patrons. Dormammu rules the Dark Dimension.'],['lore','Mutants','The X-gene grants abilities. “Omega-level” marks potential without a meaningful upper limit in a given power. Krakoa became a mutant nation in 2019.'],['lore','Celestials, Eternals, Deviants','Celestials experimented on early humanity, producing the long-lived Eternals and the unstable Deviants.'],['lore','Kree and Skrulls','Rival alien empires; Skrulls are known shapeshifters.'],['lore','Inhumans','Humans altered by Kree experiments; Terrigen Mist activates their powers.'],['lore','Symbiotes','Bonding alien organisms, linked in later comics to the god Knull.'],
+['glossary','Omniverse','The totality of all multiverses and fictional realities.'],['glossary','Nexus Being','A rare individual whose importance affects the stability of realities.'],['glossary','Skyfather','Informal term for the head of a godly pantheon, such as Odin or Zeus.'],['glossary','Herald','A servant empowered by Galactus to find worlds.'],['glossary','Abstract entity','A being embodying a concept, such as Death or Eternity.'],['glossary','Reality warper','Someone who can alter what is real.']];
+const xr=x=>`<div class="item"><h3>${x[1]}</h3><p>${x[2]}</p><p class="mute">Unsourced</p></div>`;
+['teams','artefacts','lore','glossary'].forEach(k=>V[k]=()=>`<h2>${k[0].toUpperCase()+k.slice(1)}</h2>`+X.filter(x=>x[0]==k).map(xr).join(''));
+let order='Release',node='Thanos';
+const M=[['Iron Man',2008,2010],['Captain America: The First Avenger',2011,1943],['The Avengers',2012,2012],['Avengers: Infinity War',2018,2018],['Captain Marvel',2019,1995],['Avengers: Endgame',2019,2023],['Doctor Strange in the Multiverse of Madness',2022,2024]];
+V.mcu=()=>`<h2>MCU timeline</h2><p class="mute">Selected films only. Story years are approximate and unsourced.</p><div class="row">${['Release','Story'].map(o=>`<button data-o="${o}" aria-pressed="${o==order}">${o} order${o==order?' ✓':''}</button>`).join('')}</div>`+[...M].sort((p,q)=>order=='Release'?p[1]-q[1]:p[2]-q[2]).map(f=>`<div class="item"><h3>${f[0]}</h3><p class="mute">Released ${f[1]}, set around ${f[2]}</p></div>`).join('');
+const L=[['Thanos','Death','devoted to'],['Thanos','Thor','enemy'],['Thor','Hulk','Avengers teammates'],['Thor','Odin','son of'],['Doctor Doom','Reed Richards','rival'],['Reed Richards','Franklin Richards','parent of'],['Jean Grey','Phoenix Force','host of'],['Scarlet Witch','Magneto','long told as his daughter; later retconned'],['Galactus','Silver Surfer','made him his herald']];
+V.links=()=>{const l=L.filter(e=>e[0]==node||e[1]==node),all=[...new Set(L.flatMap(e=>[e[0],e[1]]))];return `<h2>Relationship graph</h2><p class="mute">Tap a connected node to recentre. Links are unsourced.</p><select id="nd" aria-label="Character">${all.map(n=>`<option ${n==node?'selected':''}>${n}</option>`).join('')}</select><svg viewBox="-200 -150 400 300">${l.map((e,i)=>{const o=e[0]==node?e[1]:e[0],g=i*2*Math.PI/l.length,x=115*Math.cos(g),y=100*Math.sin(g);return `<line x2="${x}" y2="${y}" stroke="var(--line)"/><g tabindex="0" role="button" data-r="${o}"><circle cx="${x}" cy="${y}" r="10" fill="var(--blue)"/><text x="${x}" y="${y+24}" text-anchor="middle">${o}</text></g>`}).join('')}<circle r="14" fill="var(--red)"/><text y="30" text-anchor="middle">${node}</text></svg>`+l.map(e=>`<div class="item">${e[0]} → ${e[1]}: ${e[2]}</div>`).join('')};
+function draw(){const h=location.hash.slice(1),v=V[h]?h:'cosmos',q=$('q').value.trim().toLowerCase();
+$('nav').innerHTML=Object.keys(V).map(k=>`<a href="#${k}" class="${k==v&&!q?'on':''}">${k=="mcu"?"MCU":k[0].toUpperCase()+k.slice(1)}</a>`).join('');
+$('prog').textContent=`${seen.length} of ${C.length} explored`;
+if(q){const f=x=>JSON.stringify($('sp').checked?x:x.filter((_,i)=>!(i==(typeof x[0]=='number'?3:5)&&x.length>2))).toLowerCase().includes(q);const r=C.filter(f).map(card).join('')+R.filter(f).map(rl).join('')+E.filter(f).map(ev).join('')+X.filter(f).map(xr).join('');$('m').innerHTML=r||'<p>No matches. Try a name such as “Thanos” or “616”.</p>'}else $('m').innerHTML=V[v]()}
+function act(e){const t=e.target.closest('[data-n],[data-x],[data-p],[data-r],[data-o]');if(!t)return;const d=t.dataset;if(d.n)pick=d.n;if(d.r)node=d.r;if(d.o)order=d.o;if(d.p)path=d.p;if(d.x){seen=seen.includes(d.x)?seen.filter(s=>s!=d.x):[...seen,d.x];try{localStorage.setItem('nx',JSON.stringify(seen))}catch(x){}}draw()}
+$('m').onclick=act;$('m').onkeydown=e=>{if(e.key=='Enter'&&(e.target.dataset.n||e.target.dataset.r))act(e)};
+$('m').onchange=e=>{if(e.target.id=='a')a=e.target.value;if(e.target.id=='b')b=e.target.value;if(e.target.id=='nd')node=e.target.value;draw()};
+$('q').oninput=$('sp').onchange=draw;addEventListener('hashchange',()=>{$('q').value='';draw()});draw();
+
+const chips=()=>'<div class="chips">'+C.map(c=>`<button data-n="${c[0]}" aria-pressed="${c[0]==pick}">${c[0]}</button>`).join('')+'</div>';
+const dos=c=>`<article class="dos"><h3>${c[0]}</h3><p class="mute">${c[1]}. ${c[2]}. ${c[3]}</p><p>${c[4]}</p><div class="tier">${c[6]}</div><div class="tags">${c[7].split(', ').map(t=>`<span>${t}</span>`).join('')}</div><p><b>Limits:</b> ${c[8]}</p>${spoil(c[5])}${src(c[9])}<button data-x="${c[0]}">${seen.includes(c[0])?'Explored ✓':'Mark explored'}</button></article>`;
+const cur=()=>C.find(c=>c[0]==pick);
+V.cosmos=()=>chips()+dos(cur());
+V.characters=()=>'<h2>Dossiers</h2>'+chips()+dos(cur());
+const tl=V.timeline;V.timeline=()=>'<div class="tl">'+tl()+'</div>';
+
+let rsel='Earth-616',esel='Secret Wars|2015',boom=null;
+const bt=(k,v,label,on)=>`<button data-${k}="${v}" aria-pressed="${on}">${label}</button>`;
+V.realities=()=>{const r=R.find(x=>x[0]==rsel);return '<div class="chips">'+R.map(x=>bt('u',x[0],x[0],x[0]==rsel)).join('')+'</div>'+rl(r)+'<div class="row"><button data-inc="1">Simulate incursion</button></div><p class="mute">Illustrative animation: two universes’ Earths collide.</p>'};
+V.timeline=()=>{const id=e=>e[1]+'|'+e[0];return '<div class="chips">'+E.map(e=>bt('e',id(e),e[0]+' '+e[1],id(e)==esel)).join('')+'</div>'+ev(E.find(e=>id(e)==esel))};
+V.links=()=>`<div class="row"><select id="nd" aria-label="Character">${[...new Set(L.flatMap(e=>[e[0],e[1]]))].map(n=>`<option ${n==node?'selected':''}>${n}</option>`).join('')}</select></div>`+L.filter(e=>e[0]==node||e[1]==node).map(e=>`<div class="item">${e[0]} → ${e[1]}: ${e[2]}<p class="mute">Unsourced</p></div>`).join('');
+const D3=['cosmos','realities','links','timeline'];let view='cosmos',rebuild=()=>{};
+const old=draw;draw=()=>{old();const h=location.hash.slice(1);view=V[h]?h:'cosmos';const q=$('q').value.trim();document.body.classList.toggle('home',D3.includes(view)&&!q);document.body.classList.toggle('dim',!D3.includes(view)||!!q);rebuild()};
+$('q').oninput=$('sp').onchange=draw;
+$('m').addEventListener('click',e=>{const t=e.target.closest('[data-u],[data-e],[data-inc]');if(!t)return;const d=t.dataset;if(d.u)rsel=d.u;if(d.e)esel=d.e;if(d.inc){boom=performance.now();return}draw()});
+try{const T=THREE,cv=$('gx'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ren=new T.WebGLRenderer({canvas:cv,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+const sc=new T.Scene();sc.background=new T.Color(0x02030a);const cam=new T.PerspectiveCamera(55,1,1,4000);cam.position.set(0,330,760);const home=new T.Vector3(0,150,370),focus=new T.Vector3();let intro=!still;if(still)cam.position.copy(home);cv.addEventListener("pointerdown",()=>intro=false);cv.addEventListener("wheel",()=>intro=false,{passive:true});
+const ctl=new T.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.enablePan=false;ctl.minDistance=140;ctl.maxDistance=800;ctl.autoRotate=!still;ctl.autoRotateSpeed=.45;
+const comp=new T.EffectComposer(ren);comp.addPass(new T.RenderPass(sc,cam));const bloom=new T.UnrealBloomPass(new T.Vector2(256,256),.7,.55,.22);comp.addPass(bloom);
+const col=[0x4fd1ff,0x9d7bff,0xff3d6e,0xffffff];
+const dot=(()=>{const c=document.createElement("canvas");c.width=c.height=64;const x=c.getContext("2d"),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,"#fff");g.addColorStop(.3,"rgba(255,255,255,.7)");g.addColorStop(1,"transparent");x.fillStyle=g;x.fillRect(0,0,64,64);return new T.CanvasTexture(c)})();const cloud=(n,f,size,c)=>{const a=[],cs=[];for(let i=0;i<n;i++){a.push(...f(i));const k=new T.Color(c||col[i%4]);cs.push(k.r,k.g,k.b)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(a,3));g.setAttribute('color',new T.Float32BufferAttribute(cs,3));return new T.Points(g,new T.PointsMaterial({size:size*2.1,map:dot,vertexColors:true,transparent:true,opacity:size<2?.85:.8,blending:T.AdditiveBlending,depthWrite:false}))};
+const rnd=Math.random,rdir=()=>new T.Vector3(rnd()-.5,rnd()-.5,rnd()-.5).normalize(),galaxy=cloud(9000,i=>{const r=30+rnd()**1.6*460,a=(i%4)*1.571+r/90+rnd()*.55;return [Math.cos(a)*r,(rnd()-.5)*45*(1-r/600)-60,Math.sin(a)*r]},1.6);
+sc.add(galaxy,cloud(2500,()=>{const v=rdir().multiplyScalar(900+rnd()*900);return v.toArray()},2.2,0x8899cc));
+const line=(pts,c,o)=>new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:c,transparent:true,opacity:o}));
+const ring=(r,c,o)=>line(Array.from({length:129},(_,i)=>new T.Vector3(Math.cos(i/64*Math.PI)*r,0,Math.sin(i/64*Math.PI)*r)),c,o);
+const fit=s=>{const y=30/innerHeight*2*Math.tan(cam.fov*Math.PI/360);s.scale.set(y*8,y,1)};const label=t=>{const c=document.createElement('canvas');c.width=512;c.height=64;const x=c.getContext('2d');x.font='600 30px "Space Grotesk",sans-serif';x.textAlign='center';x.fillStyle='#cdd6ff';x.fillText(t,256,42);const s=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),depthTest:false,transparent:true,sizeAttenuation:false}));s.userData.label=1;fit(s);return s};
+const orb=(name,pos,c,size,on,geo)=>{const g=new T.Group();g.position.copy(pos);const core=new T.Mesh(new T.IcosahedronGeometry(size*.45,1),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(.6)}));const cage=new T.Mesh(geo||new T.IcosahedronGeometry(size,1),new T.MeshBasicMaterial({color:c,wireframe:true,transparent:true,opacity:on?.9:.3}));const l=label(name);l.position.y=-size-12;g.add(core,cage,l);if(on){const h=ring(size*1.8,0xff3d6e,1);h.rotation.x=1.2;g.add(h);g.userData.halo=h}g.userData.name=name;g.userData.cage=cage;return g};
+let world=new T.Group(),orbs=[],pulses=[],pair=null;sc.add(world);
+const V3=(r,a,y)=>new T.Vector3(Math.cos(a)*r,y,Math.sin(a)*r);
+const link=(a,b)=>{world.add(line([a,b],0x6a7cff,.35));const d=new T.Mesh(new T.SphereGeometry(1.8),new T.MeshBasicMaterial({color:0xffffff}));world.add(d);pulses.push([d,a,b,rnd()])};
+const add=o=>{orbs.push(o);world.add(o)};
+rebuild=()=>{world.traverse(o=>{o.geometry&&o.geometry.dispose();if(o.material){o.material.map&&o.material.map.dispose();o.material.dispose()}});sc.remove(world);world=new T.Group();sc.add(world);orbs=[];pulses=[];pair=null;galaxy.visible=view!='links';
+if(view=='realities'){R.forEach((r,i)=>{const p=i?V3(170,i*1.047,(i%2)*60-30):V3(0,0,0),on=r[0]==rsel,o=orb(r[0],p,col[i%3],on?34:24,on,new T.SphereGeometry(on?34:24,18,12));o.add(cloud(260,()=>rdir().multiplyScalar(rnd()*(on?30:20)).toArray(),1.6,col[i%3]));add(o);if(i)link(V3(0,0,0),p)});pair=[orbs[1],orbs[2],orbs[1].position.clone(),orbs[2].position.clone()]}
+else if(view=='timeline'){let prev;E.forEach((e,i)=>{const p=V3(110,i*.95,i*34-120),id=e[1]+'|'+e[0];add(orb(e[0]+' '+e[1],p,col[i%3],id==esel?16:10,id==esel));if(prev)link(prev,p);prev=p})}
+else if(view=='links'){const l=L.filter(e=>e[0]==node||e[1]==node),o0=V3(0,0,0);add(orb(node,o0,col[2],28,true));l.forEach((e,i)=>{const p=V3(150,i*6.283/l.length,(i%2)*50-25);add(orb(e[0]==node?e[1]:e[0],p,col[0],14));link(o0,p)})}
+else{C.forEach((c,i)=>{const r=i?[0,75,135,200][1+i%3]:0,p=V3(r,i*2.4,i?((i%4)-1.5)*30:45),on=c[0]==pick;const geo=[null,new T.OctahedronGeometry(on?22:14),new T.TetrahedronGeometry(on?24:16),new T.DodecahedronGeometry(on?22:14)][i%4];add(orb(c[0],p,on?col[2]:col[i%2],on?22:14,on,geo))});[75,135,200].forEach(r=>world.add(ring(r,0x4fd1ff,.22)));link(orbs[0].position,orbs[1].position)}const sel=orbs.find(o=>o.userData.halo);focus.copy(sel?sel.position:new T.Vector3()).multiplyScalar(.55)};
+const size=()=>{const w=innerWidth,h=innerHeight,wide=w>=900;ren.setSize(w,h,false);comp.setSize(w,h);cam.aspect=w/h;cam.fov=wide?55:Math.min(95,55*Math.max(1,.85*h/w));cam.setViewOffset(w,h,wide?130:0,wide?0:h*.22,w,h);cam.updateProjectionMatrix();sc.traverse(o=>o.userData.label&&fit(o))};
+addEventListener('resize',size);size();
+let dn=null;const ray=new T.Raycaster();
+cv.addEventListener('pointerdown',e=>dn=[e.clientX,e.clientY]);
+cv.addEventListener('pointerup',e=>{if(!dn||Math.hypot(e.clientX-dn[0],e.clientY-dn[1])>8)return;ray.setFromCamera({x:e.clientX/innerWidth*2-1,y:1-e.clientY/innerHeight*2},cam);let best,bd=26;orbs.forEach(o=>{const d=ray.ray.distanceToPoint(o.position);if(d<bd){bd=d;best=o}});if(!best)return;const n=best.userData.name;if(view=='cosmos')pick=n;else if(view=='links')node=n;else if(view=='realities')rsel=n;else{const ev=E.find(x=>x[0]+' '+x[1]==n);esel=ev[1]+'|'+ev[0]}draw()});
+const tick=t=>{requestAnimationFrame(tick);const s=still?0:t/1000;galaxy.rotation.y=s*.025;orbs.forEach((o,i)=>{o.userData.cage.rotation.set(s*.4+i,s*.6,0);if(o.userData.halo)o.userData.halo.rotation.z=s});pulses.forEach(p=>p[0].position.lerpVectors(p[1],p[2],(s*.25+p[3])%1));
+if(boom&&pair){const k=(t-boom)/3200,[a,b,pa,pb]=pair,m=pa.clone().add(pb).multiplyScalar(.5),j=Math.min(1,Math.max(0,k*1.6));a.position.lerpVectors(pa,m,j*j);b.position.lerpVectors(pb,m,j*j);const f=k>.62?1+(k-.62)*9:1;a.scale.setScalar(f);b.scale.setScalar(f);bloom.strength=k>.62&&k<1?2.2:.7;if(k>1){boom=null;rebuild()}}
+if(intro){cam.position.lerp(home,.035);if(cam.position.distanceTo(home)<3)intro=false}ctl.target.lerp(focus,.04);ctl.update();const used=[];[...orbs].sort((a,b)=>!!b.userData.halo-!!a.userData.halo).forEach(o=>{const l=o.children.find(x=>x.userData.label),v=o.position.clone().project(cam),x=v.x*innerWidth/2,y=v.y*innerHeight/2,hit=used.some(u=>Math.abs(u[0]-x)<96&&Math.abs(u[1]-y)<20);l.visible=!hit;if(!hit)used.push([x,y])});comp.render()};requestAnimationFrame(tick);
+}catch(err){console.error(err);document.body.classList.add('no3d')}
+Object.assign(S,{wt:['Wikipedia: Thanos','https://en.wikipedia.org/wiki/Thanos'],im:['Marvel.com: Iron Man #55','https://www.marvel.com/comics/issue/9610/iron_man_1968_55'],md:['Marvel.com: Death','https://marvel.com/articles/comics/meet-death-embodiment-cosmic-force'],eb:['EBSCO: Infinity Gauntlet','https://www.ebsco.com/research-starters/literature-and-writing/infinity-gauntlet'],cw:['ComicBook.com: 1970s stories','https://comicbook.com/comics/list/the-7-best-avengers-comic-book-stories-of-the-1970s-ranked/'],cd:['ComicBook.com: debut date','https://comicbook.com/comics/feature/53-years-ago-marvels-best-villain-made-his-halloween-debut'],cv:['ComicBook.com: versions ranked','https://comicbook.com/comics/list/the-10-most-powerful-versions-of-thanos-ranked/']});
+C.find(c=>c[0]=='Thanos')[9]=['wt','im'];
+const TH={Classic:['Planetary and above',[
+['First appearance: The Invincible Iron Man #55, cover-dated February 1973.','Officially established',['im','wt']],
+['The issue went on sale on 31 October 1972, earlier than its cover date.','Strongly supported',['cd']],
+['Created by Jim Starlin; the debut issue was co-scripted by Mike Friedrich.','Strongly supported',['wt']],
+['An Eternal–Deviant warlord from Titan.','Strongly supported',['wt']],
+['In the Thanos War (Iron Man #55, Captain Marvel #25–33, Avengers #125) he seeks the Cosmic Cube to win Death’s love.','Strongly supported',['cw'],1]]],
+'Infinity Gauntlet':['Universal (editorial tier)',[
+['The Thanos Quest #1–2 (1990) follows his gathering of the gems.','Officially established',['md']],
+['In Infinity Gauntlet #1 (1991) he kills half of all life to court Death.','Officially established',['md'],1],
+['Nebula takes the Gauntlet, and Thanos helps the heroes against her.','Strongly supported',['eb'],1]]],
+'The End':['Multiversal (editorial tier)',[
+['In Marvel Universe: The End (2003) the Heart of the Universe lets him overpower beings including the Living Tribunal.','Strongly supported',['cv'],1],
+['Whether this story counts as canon is contested; the cited ranking calls it non-canon.','Disputed',['cv']]]]};
+let ver='Classic';
+const thanos=()=>{if(pick!='Thanos')return '';const [tier,cl]=TH[ver];return '<div class="chips">'+Object.keys(TH).map(k=>`<button data-v="${k}" aria-pressed="${k==ver}">${k}</button>`).join('')+`</div><article class="dos"><h3>${ver} Thanos</h3><div class="tier">${tier}</div>`+cl.map(c=>c[3]&&!$('sp').checked?'<p class="mute">Spoiler claim hidden</p>':`<div class="item"><p>${c[0]}</p><p class="mute"><b>${c[1]}</b></p>${src(c[2])}</div>`).join('')+'</article>'};
+V.cosmos=()=>chips()+dos(cur())+thanos();
+V.characters=()=>'<h2>Dossiers</h2>'+chips()+dos(cur())+thanos();
+$('m').addEventListener('click',e=>{const t=e.target.closest('[data-v]');if(t){ver=t.dataset.v;draw()}});
+Object.assign(S,{ge:['Marvel.com: Galactic empires','https://marvel.com/articles/comics/a-complete-guide-to-marvel-s-galactic-empires'],s138:['Marvel.com: Strange Tales #138','https://www.marvel.com/comics/issue/11059/read'],etw:['Wikipedia: Eternity','https://www.wikipedia.org/wiki/Eternity_(Marvel_Comics)'],d5:['ComicBook.com: cosmic beings','https://comicbook.com/comics/list/5-marvel-beings-that-even-doctor-doom-has-to-be-careful-around/'],ltm:['Wikipedia mirror: Living Tribunal','https://cavac.at/cavacopedia/Living%20Tribunal']});
+C.push(['Death','Abstract','Captain Marvel #26 (1973), modern form','Mike Friedrich, Jim Starlin','The embodiment of death, and the object of Thanos’s devotion.','In The Infinity Gauntlet he kills half of all life to court her.','Cosmic abstract (editorial)','Dominion over death','Not established here',['md','d5']]);
+C.find(c=>c[0]=='Eternity')[9]=['et','etw','s138'];
+const CL={'Living Tribunal':[
+['First appearance: Strange Tales #157, June 1967.','Strongly supported',['triw','ge']],
+['Created by Stan Lee, Marie Severin and Herb Trimpe.','Strongly supported',['triw']],
+['Serves as the agent of the One Above All.','Strongly supported',['d5']],
+['Prevents the Infinity Gems from being used in unison.','Strongly supported',['ltm']],
+['Dies fighting the Beyonders, revealed during Time Runs Out.','Strongly supported',['ltm'],1],
+['A version of Adam Warlock later takes the vacant post.','Strongly supported',['triw'],1]],
+Eternity:[
+['First mentioned in Strange Tales #134; first appears in #138, November 1965.','Officially established',['et','s138']],
+['Created by Stan Lee and Steve Ditko.','Strongly supported',['etw']],
+['Born when the previous universe died.','Officially established',['et']],
+['Answers only to the Living Tribunal.','Officially established',['ge']]],
+Death:[
+['Modern form first appears in Captain Marvel #26 (1973), by Mike Friedrich and Jim Starlin.','Strongly supported',['d5']],
+['Resurrects Thanos because she believes life has grown excessive.','Officially established',['md'],1],
+['Thanos courts her by killing half of all life in Infinity Gauntlet #1.','Officially established',['md'],1]]};
+const cluster=()=>{const cl=CL[pick];if(!cl&&pick!='Thanos')return '';return (cl?`<article class="dos"><h3>Sourced claims</h3>`+cl.map(c=>c[3]&&!$('sp').checked?'<p class="mute">Spoiler claim hidden</p>':`<div class="item"><p>${c[0]}</p><p class="mute"><b>${c[1]}</b></p>${src(c[2])}</div>`).join('')+'</article>':thanos())+'<p class="mute">Connected dossiers</p><div class="chips">'+['Thanos','Death','Eternity','Living Tribunal'].filter(n=>n!=pick).map(n=>`<button data-n="${n}">${n}</button>`).join('')+'</div>'};
+V.cosmos=()=>chips()+dos(cur())+cluster();
+V.characters=()=>'<h2>Dossiers</h2>'+chips()+dos(cur())+cluster();
+draw();
+</script></body></html>

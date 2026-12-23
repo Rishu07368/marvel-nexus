@@ -1,0 +1,7 @@
+.nav { position:absolute; z-index:30; top:18px; left:104px; display:flex; gap:3px; padding:3px; border:1px solid rgba(220,230,255,.16); background:rgba(4,5,13,.66); backdrop-filter:blur(14px); border-radius:999px; }
+.nav a { color:#adb7d1; text-decoration:none; font-size:10px; letter-spacing:.08em; text-transform:uppercase; border-radius:999px; padding:6px 9px; }
+.nav a.active { color:#fff; background:rgba(255,255,255,.11); }
+@media (max-width:700px) {
+  .nav { top:12px; left:76px; max-width:calc(100vw - 88px); overflow-x:auto; }
+  .nav a { white-space:nowrap; padding:5px 7px; }
+}
